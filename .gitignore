@@ -8,14 +8,12 @@ airflow/webserver_config.py
 airlfow/airflow.cfg
 
 
-.vscode
 # C extensions
 .terraform.lock.hcl
 .terraform
 *.so
 credential.txt
 .gitconfig
-.env
 saved_models/*
 .jupyter
 .local
@@ -119,7 +117,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -144,3 +141,5 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+config.bat
+node_modules
